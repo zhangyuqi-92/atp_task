@@ -1,0 +1,41 @@
+{
+  "versions": [
+    {
+      "categoryOrder": [
+        "常用网址",
+        "搜索",
+        "镜像仓库"
+      ],
+      "collapsedCategories": [],
+      "id": "default",
+      "name": "通用版本",
+      "urls": [
+        {
+          "category": "搜索",
+          "id": 57,
+          "name": "百度",
+          "notes": "huangjian/1,liufei/1",
+          "url": "https://www.baidu.com",
+          "version_id": "default"
+        },
+        {
+          "category": "常用网址",
+          "id": 61,
+          "name": "qoder",
+          "notes": "",
+          "url": "https://qoder.com/",
+          "version_id": "default"
+        },
+        {
+          "category": "镜像仓库",
+          "id": 62,
+          "name": "github",
+          "notes": "",
+          "url": "https://github.com/",
+          "version_id": "default"
+        }
+      ]
+    }
+  ],
+  "officeCurrentVersionId": "default"
+}
